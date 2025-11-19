@@ -67,7 +67,7 @@
 //let newarray = animals.filter(item => item.length < 4);
 //console.log(newarray);
 
-//Using FILTER() printing names older than 22
+// Using FILTER() printing names older than 22
 //let users = [
   //  {name: "Alice", age: 20},
     //{name: "Bob", age: 25},
@@ -76,7 +76,7 @@
   //let newarray = users.filter(items => items.age > 22);
   //console.log(newarray);
 
-//Using FIND() printing first element greater than 10
+// Using FIND() printing first element greater than 10
   //let list = [5, 12, 8, 130, 44];
   //let newarray = list.find(num => num > 10);
   //console.log(newarray);
