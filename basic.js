@@ -192,8 +192,10 @@ console.log(message);*/
 //console.log(message);
 
 
-///...Switch
-/* let day =7;
+
+//...Switch
+/* let day = 7;
+>>>>>>> 293f1f9 (Updating Learning folder)
 switch(day){
   case 1:
     console.log("It is monday");
@@ -270,6 +272,107 @@ console.log(lettergrade);*/
     console.log(i)}}
 printA(5);*/
 
+
+//...Calling the method
+// let student = {
+//   name : "aakrist",
+//   age : 20,
+//   info(){
+//     console.log(this.name, this.age);
+//   }
+// }
+//student.info();
+
+//...Creating a calculator object with add() method
+// let calculator = {
+//   num1 : 3,
+//   num2 : 5, 
+//   add(){
+//     return this.num1 + this.num2;
+//   }
+// };
+// console.log(calculator.add());
+
+
+// person = {
+//   name : "messi",
+//   sayHello(){
+//     console.log("Hello", this.name);
+//   }
+// }
+//person.sayHello();
+
+//...Bank object with withdraw method
+// let bankacc = {
+//   balance : 5000,
+//   withdraw(){
+//     let amt1 = prompt("Enter amount to withdraw: ");
+//     amt1 = Number(amt1);
+//     let withdrawAmt = this.balance - amt1;
+//     console.log(withdrawAmt);
+//   } 
+// }
+// bankacc.withdraw();
+
+
+//...Constructors
+// function Car(make, model, year, color){
+//   this.make = make,
+//   this.model = model,
+//   this.year = year,
+//   this.color = color,
+//   this.drive = function(){console.log(`You drive the ${this.model}`)}
+// }
+
+// const car1 = new Car("Ford", "Mustang", 2024, "red");
+// const car2 = new Car("Ford", "Mustang", 2024, "blue");
+// const car3 = new Car("Ford", "Mustang", 2024, "green");
+
+// console.log(car1.make);
+// console.log(car1.model);
+// console.log(car1.year);
+// console.log(car1.color);
+
+// console.log(car2.make);
+// console.log(car2.model);
+// console.log(car2.year);
+// console.log(car2.color)
+
+// console.log(car3.make);
+// console.log(car3.model);
+// console.log(car3.year);
+// console.log(car3.color)
+
+// car1.drive();
+// car2.drive();
+//car3.drive();
+
+
+//...Classes
+// class Product{
+//   constructor(name, price){
+//     this.name = name;
+//     this.price = price;
+//   }
+
+
+// displayProduct(){
+//   console.log(`Product: ${this.name}`);
+//   console.log(`Price: ${this.price.tofixed(2)}`);
+//   }
+//   calcluateTotal(salesTax){
+//     return this.price + (this.price * salesTax);
+//   }
+// }
+// const salesTax = 0.05;
+// const product1 = new Product("shirt", 20);
+// const product2 = new Product("pants", 22);
+// const product3 = new Product("Underwear", 100);
+
+// product1.displayProduct();
+
+// const total = product1.calcluateTotal(salesTax);
+//console.log(`Total price (with tax): ${total.tofixed(2)}`);
 
 
 
