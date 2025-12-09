@@ -13,7 +13,7 @@
 //let a = fruits.shift();
 //console.log(fruits);
 
-//...Finding the lenth of an array.
+//...Finding the length of an array.
 //let fruits = ["apple", "mango", "orange", "banana", "avacado"]
 //let a = fruits.length;
 //console.log(a);
@@ -82,8 +82,45 @@
   //console.log(newarray);
 
 
-  
+//Sum of numbers 
+// let numbers = [1, 2, 34, 5, 6, 6];
+// let num = 0;
+// for(let i = 0; i < numbers.length; i++){
+//   num += numbers[i];
+//}
+//console.log(num);
   
 
+//Finding Largest number 
+// let numbers = [1, 4, 6, 99, 78];
+// largest_num = Math.max(...numbers);
+//console.log(largest_num);
 
+
+//Largest number
+// let numbers = [1, 3, 5, 77];
+// let largest_num = [];
+// for(let i of numbers){
+//   if(i > largest_num){
+//     largest_num = i;
+    
+//   }
+// }
+//console.log(largest_num);
  
+
+//Finding Smallest number 
+// let numbers = [ 2, 4, 5, 6, 3, 7];
+// let smallest_num = numbers[0];
+// for(let i of numbers){
+//   if(i < smallest_num){
+//     smallest_num = i;
+//   }
+// }
+//console.log(smallest_num);
+
+
+let arr = [2, 3, 5, 6, 8];
+for(let i = arr.length -1; i >= 0; i--){
+  console.log(arr[i]);
+}

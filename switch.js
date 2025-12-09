@@ -21,7 +21,7 @@ switch(day){
     case 7:
       console.log("It is sunday.");
       break;
-      default:
+    default:
         console.log(`${day} is not a day.`);} 
 
 let lettergrade;
